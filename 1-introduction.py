@@ -7,7 +7,7 @@ in terminal and it will create the file
 
 # File with introduction.py created
 
-# print ("Hello, welcome to the introduction to Python programming!")
+print ("Hello, welcome to the introduction to Python programming!")
 # to run we can use the command line and type python3 introduction.py
 
 """
