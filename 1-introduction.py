@@ -138,3 +138,40 @@ print(f"{z:,}")
 z = x / y
 print(round(z))
 print(f"{z:.2f}") # round upto 2 decimal places
+
+
+"""
+def short for define is used for user defined function
+scope defines in which function we can use the calling function
+return is used so that a function return a value explicitly
+"""
+def hello(self="World"):
+    self.name = name
+    print(f"Hello, {self.name}")
+
+hello()
+name = input("whats your name?")
+hello(name)
+
+
+# Reordering for more convenience (Scope)
+def main():
+    name = input("What is your name?")
+    hello(name)
+
+def hello(self):
+    print(f"Hello, {self.name}")
+
+main()
+
+# Return use
+def main():
+    x = int(input("what is x?"))
+    print("x quared is", square(x))
+
+def square(n):
+    return n * n
+    # n ** 2
+    # pow(n, 2)
+
+main()
