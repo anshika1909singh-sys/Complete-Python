@@ -25,3 +25,22 @@ while i <= 3:
     i = i + 1     # this will increment the value of i by 1, when i becomes greater than 4, code execution will stop
     # i += 1
 
+"""
+for loop is mostly used in list data type
+we use for loop when we already know how many times we want to execute the program
+"""
+for i in [0, 1, 2]:  # if we want to execute the perform many times,it would be hard to write no. in list
+    print("meow")
+
+# use of function called range, used instead of bigger list
+for i in range(3):
+    print("meow")
+
+# instead of variable i we can use _ 
+for _ in range(3):
+    print("meow")
+
+# other way to write the above code
+print("meow\n" * 3)
+print("meow\n" * 3, end="")
+
