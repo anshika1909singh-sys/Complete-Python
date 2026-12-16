@@ -44,3 +44,52 @@ for _ in range(3):
 print("meow\n" * 3)
 print("meow\n" * 3, end="")
 
+# infinite loop, and using input from user
+# while True:
+#     n = int(input("What is n?"))
+#     if n > 0:
+#         break
+
+# for _ in range(n):
+#     print("meow")
+
+
+# using function
+def main():
+    number = get_number()
+    meow(number)
+
+def get_number():
+    while True:
+        n = int(input("What is n?"))
+        if n > 0:
+            break
+    return n
+        
+def meow(n):
+    for _ in range(n):
+        print("meow")
+
+main()
+
+"""
+List is container containing the items of same data type, the data type can be anything, but it should be same entirely
+Indexing in list starts from 0, and goes like 0, 1, 2, .....
+"""
+students = ["Hermione", "Harry", "Ron" ]
+ 
+print(students[0])
+print(students[1])
+print(students[2])
+
+# using for loop, no need to know the no. of items in list
+for student in students:
+    print(student)
+
+# another way to write the above code
+for i in range(len(students)):
+    print(students[i])
+
+# Ranking students using iteration
+for i in range(len(students)):
+    print(i + 1, students[i])
