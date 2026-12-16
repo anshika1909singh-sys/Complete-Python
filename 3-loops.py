@@ -93,3 +93,41 @@ for i in range(len(students)):
 # Ranking students using iteration
 for i in range(len(students)):
     print(i + 1, students[i])
+
+students = ["Hermione", "Harry", "Ron", "Draco"]
+houses = ["Gryffindor", "Gryffindor", "Gryffindor", "Slytherin"]
+
+"""
+Disctionary are data structure which store data as key:value pair
+It shows the association of data
+we use dict with {} curly braces
+"""
+students = {
+    "Hermione": "Gryffindor", 
+    "Harry": "Gryffindor", 
+    "Ron": "Gryffindor", 
+    "Draco":"Slytherin"
+}
+
+print(students["Hermione"])  # This will give me the house of Hermione
+print(students["Harry"])
+
+for student in students:
+    print(student)  # This will give only keys
+    print(student, students[student], sep=", ") # This will give key values both
+
+# What if we have more than 2 data of a same thing, like in above example we have name and student
+# What if we have name, house, and patronus
+
+student = [
+    {"name": "Hermione", "house": "Gryffindor", "patronus": "Otter"},
+    {"name": "Harry",  "house": "Gryffindor", "patronus": "Stag"},
+    {"name": "Ron",  "house": "Gryffindor", "patronus": None}
+]
+
+for student in students:
+    print(student["name"], student["house"], student["patronus"], sep = ", ")
+
+# Dictonary data can be sorted for better performance
+
+
