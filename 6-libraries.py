@@ -44,3 +44,20 @@ Command line argument is used for values or options passed directly to a program
 
 import sys
 print("hello, my name is", sys.argv[1])  # sys.argv is used for vector input
+# If we don't give the input while running the program, it will give an IndexError
+
+# Handling the above error if it happens
+try:
+    print("hello, my name is", sys.argv[1])
+except IndexError:
+    print("Too few arguments")
+
+# Another way
+if len(sys.argv) < 2:
+    print("Too few arguements")
+elif len(sys.argv) > 2:
+    print("Too many arguements")
+else:
+    print("hello, my name is", sys.argv[1])
+
+    
