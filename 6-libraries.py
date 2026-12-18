@@ -59,5 +59,48 @@ elif len(sys.argv) > 2:
     print("Too many arguements")
 else:
     print("hello, my name is", sys.argv[1])
+# If we pass two words as our full name it will show too many arguments as two words have different indexes
+# But if we want to pass the full name and treat it as one word, we can use "two words", and this will make the two words as one without any exception
 
-    
+# Another way to handle the same error using sys.exit
+if len(sys.argv) < 2:
+    sys.exit("Too few arguements")
+elif len(sys.argv) > 2:
+    print("Too many arguements")
+
+print("hello, my name is", sys.argv[1])
+
+# Taking more than one input using sys.argv
+if len(sys.argv) < 2:
+    sys.exit("Too few arguements")
+
+for arg in sys.argv:
+    print("hello, my name is ", arg)  # This will give n + 1 outputs as argv[0] is the file name
+
+# Slices - Subset of a list
+if len(sys.argv) < 2:
+    sys.exit("Too few arguements")
+
+for arg in sys.argv[1:]: 
+    print("hello, my name is ", arg)  # This will give only n outputs as argv[0] is excluded
+
+"""
+Packages - Third party modules in python that needs to be installed
+We can download the packages from PyPI.org
+pip allows to install the packages on the device
+"""
+
+# run pip install cowsay in terminal to access the cowsay packages
+import cowsay
+
+if len(sys.argv) == 2:
+    cowsay.cow("hello, " + sys.argv[1])
+    # This will print a cow saying the input
+
+if len(sys.argv) == 2:
+    cowsay.trex("hello, " + sys.argv[1])
+
+
+
+
+
