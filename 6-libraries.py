@@ -42,9 +42,12 @@ Command line argument is used for values or options passed directly to a program
 """
 # sys module
 
+# argv can only be run using terminal, python file_name input
 import sys
 print("hello, my name is", sys.argv[1])  # sys.argv is used for vector input
 # If we don't give the input while running the program, it will give an IndexError
+# for above code we can run it using, python 6-libraries.py Name
+
 
 # Handling the above error if it happens
 try:
