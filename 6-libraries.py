@@ -29,4 +29,18 @@ for card in cards:
     print(card)
 
 
-    
+"""
+Statistics library is used to do statistical sort of operations, suchh as mean, median, mode, and etc.
+"""
+# Average 
+import statistics
+
+print(statistics.mean([100, 90]))
+
+"""
+Command line argument is used for values or options passed directly to a program via the terminal or command prompt when it is executed.
+"""
+# sys module
+
+import sys
+print("hello, my name is", sys.argv[1])  # sys.argv is used for vector input
