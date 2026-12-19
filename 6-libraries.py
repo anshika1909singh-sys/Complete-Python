@@ -94,14 +94,14 @@ pip allows to install the packages on the device
 """
 
 # run pip install cowsay in terminal to access the cowsay packages
-import hello
+import cowsay
 
 if len(sys.argv) == 2:
-    hello.cow("hello, " + sys.argv[1])
+    cowsay.cow("hello, " + sys.argv[1])
     # This will print a cow saying the input
 
 if len(sys.argv) == 2:
-    hello.trex("hello, " + sys.argv[1])
+    cowsay.trex("hello, " + sys.argv[1])
 
 
 
