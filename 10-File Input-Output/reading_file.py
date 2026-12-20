@@ -29,16 +29,21 @@ hello, Monica
 """
 
 # If we want to sort the names and then print the output, first we need to create a list and save the sorted names and then print the output according to sorted list
-names = []
+# names = []
 
-with open("10-File Input-Output/names.txt") as file:
-    for line in file:
-        names.append(line.rstrip())
-for name in sorted(names):
-    print(f"hello, {name}")
+# with open("10-File Input-Output/names.txt") as file:
+#     for line in file:
+#         names.append(line.rstrip())
+# for name in sorted(names):
+#     print(f"hello, {name}")
 """
-Output of above code :-
+Output of above code, sorted order:-
 hello, Monica
 hello, Rachel
 hello, Ross
 """
+
+# with open("10-File Input-Output/names.txt") as file:
+#   for line in sorted(file):
+#     print("hello,", line.rstrip())
+# it will give the same output as above, but in this case the file will be sorted instead of list
